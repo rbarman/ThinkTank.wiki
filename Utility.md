@@ -8,6 +8,6 @@ Utility functions
       
 `           node clear.js Debate  `
 
-      Removes all Debate Objects in Parse.
+   Removes all Debate Objects in Parse.
       
-      Only works for custom Objects. Can not remove User, Session, etc
+   Only works for custom Objects. Can not remove User, Session, etc
