@@ -10,4 +10,6 @@ Takes command line argument to remove all Objects of a certain Parse class.
 
 Removes all Debate Objects in Parse.
       
-Only works for custom Objects. Can not remove User, Session, etc
+      `node clear.js All`
+
+Removes all Objects in Parse.
