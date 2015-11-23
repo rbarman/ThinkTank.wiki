@@ -1,6 +1,6 @@
 Utility functions 
 
-* Utility functions are found in utility/ and help automate the debugging and testing process
+* Utility functions are found in `utility/` and help automate the debugging and testing process
 
 **1. clear.js [args]**
 
