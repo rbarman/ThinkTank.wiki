@@ -2,6 +2,8 @@ Utility functions
 
 * Utility functions are found in `utility/` and help automate the debugging and testing process
 
+* Make sure there is a `utility/config.js` file that contains all Parse API keys 
+
 **1. clear.js [args]**
 
 Takes command line argument to remove all Objects of a certain Parse class.    
